@@ -8,38 +8,28 @@ Species variants of animals are listed, but not captive-bred colors.
 
 Release 1 (1.0 & 1.1)
 
-* [[Takin]] (Mishmi, Bhutan, Golden, Sichuan)
-* [[Western Lowland Bongo]] 
-* [[Lowland Nyala]]
-* [[Saiga Antelope]]
-* [[Tibetan Antelope]]
-* [[Serval]]
-* [[Fennec Fox]]
-* [[Emu]]
-* [[Kiwi]] (Southern Brown, Northern Brown, Okarito, Greater Spotted, Lesser Spotted, Manakura)
-* [[Mouse Deer]] (Water, Indian Spotted, Sri Lankan, Yellow Striped, Javan, Lesser, Greater, Philippine, Vietnam, Williamson's)
-* [[Margay]]
-* [[Eurasian Hoopoe]]
-* [[Sloth Bear]]
-* [[Eurasian Hamster]]
-* [[Pallas Cat]]
-* [[Tamarin]] (Cotton Top, Emperor, Red Handed, Pied, Eastern Black Handed, White Footed, Golden Lion, Golden Headed Lion, Black Lion, Blackfaced Lion, Moustached, Geoffrey's)
-* [[Caracal]]
-* [[Manakin]] (Araripe, Blue-backed, Blue-capped, Golden-headed, Red-headed White-bearded, White-collared, White-crowned, Band-tailed, Golden-collared)
-* [[Spectacled Caiman]]
-* [[Squirrel Monkey]]
-* [[Guanaco]]
-
-Release 2 (2.0+)
-- [[Warthog]]
-- [[Pygmy Hippo]]
-- [[Quetzal]] (Crested, Golden-Headed, Pavonine, Resplendent, White-Tipped)
-- [[Hammerkop]]
+* [[Lionfish]] (Red, Common, Spotfin, Clearfin)
+* [[Napoleon Wrasse]]
+* [[Nurse Shark]]
+* [[Blacktip Shark]]
+* [[Cuban Crocodile]]
+* [[Alligator Gar]]
+* [[Cownose Ray]]
+* [[Harbor Seal]]
+* [[Ribbon Seal]] 
+* [[Elephant Seal]] (Northern, Southern)
+* [[Grey Seal]]
+* [[Pacific Whitesided Dolphin]]
+* [[Kingfisher]] (Common, Sacred, Amazon, Pied, Belted, Guam)
 
 ### Ambients
-* [[Discus Fish]]
-* [[Oscar]]
-* [[Tetra]]
-* [[Flowerhorn Cichlid]]
-* [[Killifish]]
+* [[Triggerfish]]
+* [[Squirrelfish]]
+* [[Cowfish]]
+* [[Moorish Idol]] 
+* [[Horseshoe Crab]]
+* [[Spotted Drum]]
+* [[Tulip Snail]]
+* [[Sea Bunny]]
+* [[Longnose Butterflyfish]]
 
