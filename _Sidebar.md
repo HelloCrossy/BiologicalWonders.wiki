@@ -2,7 +2,7 @@
 
 # **[[Animals|List-of-all-animals]]**
 - [[Biological Wonders 1.0]]
-- [[Ambients]]
+- [Ambients](https://github.com/HelloCrossy/BiologicalWonders/wiki/List-of-all-animals#ambients)
 
 ### [[Blocks]]
 
