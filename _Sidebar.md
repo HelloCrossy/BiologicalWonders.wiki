@@ -2,6 +2,7 @@
 
 # **[[Animals|List-of-all-animals]]**
 - [[Biological Wonders 1.0]]
+- [[Ambients]]
 
 ### [[Blocks]]
 
