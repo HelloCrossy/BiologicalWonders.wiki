@@ -1,7 +1,7 @@
 ### **[[Home]]**
 
 # **[[Animals|List-of-all-animals]]**
-- [[1.0 - Welcome to the Ocean]]
+- [[Biological Wonders 1.0]]
 
 ### [[Blocks]]
 
