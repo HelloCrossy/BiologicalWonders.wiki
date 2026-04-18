@@ -10,6 +10,4 @@ What you need:
 * ZAWA: Evolved's latest version from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/zawa-evolved) or [Modrinth](https://modrinth.com/mod/zawa-evolved)#
 * Biological Wonder's latest version from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/biological-wonders)
 
-Drop the mod file directly in your minecraft instance's `/mods` folder. Alternatively, you can import ZAWA and addons through various minecraft launchers such as CurseForge, MultiMC, or GDLauncher.
-
-NEVER download ZAWA from any website that isn't curseforge.com or modrinth.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
+NEVER download ZAWA or Biological Wonders from any website that isn't curseforge.com or modrinth.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
