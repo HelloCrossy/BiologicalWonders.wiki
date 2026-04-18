@@ -17,14 +17,3 @@ Biological Wonders 1.0 is the first official release of Biological Wonders. It w
 * [[Grey Seal]]
 * [[Pacific Whitesided Dolphin]]
 * [[Kingfisher]] (Common, Sacred, Amazon, Pied, Belted, Guam)
-
-AMBIENTS
-* [[Triggerfish]]
-* [[Squirrelfish]]
-* [[Cowfish]]
-* [[Moorish Idol]] 
-* [[Horseshoe Crab]]
-* [[Spotted Drum]]
-* [[Tulip Snail]]
-* [[Sea Bunny]]
-* [[Longnose Butterflyfish]]
